@@ -38,9 +38,9 @@ export const exportInvoiceDetailPDF = (res: Response, invoice: any, filename = '
   doc.fontSize(10).fillColor('#64748b').font('Helvetica').text(`Kỳ hóa đơn: Tháng ${invoice.billingMonth}/${invoice.billingYear}`, 50, 155, { align: 'center' });
 
   // 3. Information details (Tenant & Invoice details)
-  doc.fillColor('#071028').fontSize(11).font('Helvetica-Bold').text('THÔNG TIN KHÁCH THUÊ', 50, 180, { underline: true });
+  doc.fillColor('#071028').fontSize(11).font('Helvetica-Bold').text('THÔNG TIN SINH VIÊN THUÊ', 50, 180, { underline: true });
   doc.fontSize(10).fillColor('#334155').font('Helvetica');
-  doc.text(`Khách thuê: ${invoice.contract?.user?.fullName || 'N/A'}`, 50, 200);
+  doc.text(`Sinh viên thuê: ${invoice.contract?.user?.fullName || 'N/A'}`, 50, 200);
   doc.text(`Mã sinh viên: ${invoice.contract?.user?.studentId || 'N/A'}`, 50, 215);
   doc.text(`Số phòng: Phòng ${invoice.room?.roomNumber || 'N/A'}`, 50, 230);
 
@@ -110,7 +110,7 @@ export const exportInvoiceDetailPDF = (res: Response, invoice: any, filename = '
 
   // 6. Signatures & Footer
   y += 50;
-  doc.fillColor('#64748b').fontSize(9).font('Helvetica-Oblique').text('Vui lòng hoàn thành thanh toán trước hạn nêu trên. Cám ơn quý khách!', 50, y, { align: 'center' });
+  doc.fillColor('#64748b').fontSize(9).font('Helvetica-Oblique').text('Vui lòng hoàn thành thanh toán trước hạn nêu trên. Cám ơn bạn sinh viên!', 50, y, { align: 'center' });
 
   y += 40;
   doc.fillColor('#071028').fontSize(10).font('Helvetica-Bold');
@@ -140,7 +140,7 @@ export const exportInvoiceHistoryPDF = (res: Response, invoices: any[], filename
   let y = 100;
   doc.fillColor('#071028').fontSize(9).font('Helvetica-Bold');
   doc.text('Số phòng', 40, y);
-  doc.text('Khách thuê', 100, y);
+  doc.text('Sinh viên thuê', 100, y);
   doc.text('Kỳ (Tháng/Năm)', 220, y);
   doc.text('Hạn đóng', 310, y);
   doc.text('Trạng thái', 390, y);
@@ -157,7 +157,7 @@ export const exportInvoiceHistoryPDF = (res: Response, invoices: any[], filename
       y = 50;
       doc.fillColor('#071028').fontSize(9).font('Helvetica-Bold');
       doc.text('Số phòng', 40, y);
-      doc.text('Khách thuê', 100, y);
+      doc.text('Sinh viên thuê', 100, y);
       doc.text('Kỳ (Tháng/Năm)', 220, y);
       doc.text('Hạn đóng', 310, y);
       doc.text('Trạng thái', 390, y);

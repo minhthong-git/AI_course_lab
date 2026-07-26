@@ -583,7 +583,7 @@ const AdminContractsPage: React.FC = () => {
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                   <span style={{ color: 'var(--color-text-muted)' }}>MSSV:</span>
-                  <strong style={{ color: 'var(--color-text)' }}>{selectedStudent.studentCode || selectedStudent.studentId}</strong>
+                  <strong style={{ color: 'var(--color-text)' }}>{selectedStudent.studentCode}</strong>
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                   <span style={{ color: 'var(--color-text-muted)' }}>Giới tính:</span>
@@ -630,7 +630,7 @@ const AdminContractsPage: React.FC = () => {
               <h2 className="modal-title">Chi tiết Hợp đồng</h2>
               <button className="modal-close" onClick={closeModal}>✕</button>
             </div>
-            <div className="modal-body">
+            <div className="modal-body" style={{ display: 'block', padding: '24px' }}>
               <div className="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl relative" id="printable-contract" style={{ backgroundColor: '#0f172a', color: 'white', fontFamily: 'Inter, sans-serif' }}>
                 <div className="h-2 bg-gradient-to-r from-primary via-secondary to-purple-500" style={{ backgroundImage: 'linear-gradient(to right, #6366f1, #a855f7, #ec4899)', height: '8px' }} />
                 
@@ -683,7 +683,7 @@ const AdminContractsPage: React.FC = () => {
 
                   {/* Tenant Information Details */}
                   <div className="bg-slate-850/20 border border-slate-800 rounded-2xl p-6 space-y-4" style={{ backgroundColor: 'rgba(15, 23, 42, 0.2)', border: '1px solid #1e293b', borderRadius: '1rem', padding: '1.5rem', marginBottom: '2rem' }}>
-                    <h3 className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4" style={{ fontSize: '0.75rem', fontWeight: 'bold', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '1rem', margin: 0 }}>Thông tin khách thuê</h3>
+                    <h3 className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4" style={{ fontSize: '0.75rem', fontWeight: 'bold', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '1rem', margin: 0 }}>Thông tin sinh viên thuê</h3>
                     
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-6" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1.5rem' }}>
                       <div>
@@ -757,7 +757,7 @@ const AdminContractsPage: React.FC = () => {
                   {/* Signatures */}
                   <div className="grid grid-cols-2 pt-8 mt-8 border-t border-slate-800" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', paddingTop: '2rem', marginTop: '2rem', borderTop: '1px solid #1e293b' }}>
                     <div className="text-center" style={{ textAlign: 'center' }}>
-                      <p className="font-bold text-slate-300 mb-1" style={{ fontWeight: 'bold', color: '#cbd5e1', margin: '0 0 0.25rem 0' }}>Khách thuê phòng</p>
+                      <p className="font-bold text-slate-300 mb-1" style={{ fontWeight: 'bold', color: '#cbd5e1', margin: '0 0 0.25rem 0' }}>Sinh viên thuê phòng</p>
                       <p className="text-xs text-slate-500 mb-16" style={{ fontSize: '0.75rem', color: '#64748b', marginBottom: '4rem' }}>(Ký và ghi rõ họ tên)</p>
                     </div>
                     <div className="text-center" style={{ textAlign: 'center' }}>

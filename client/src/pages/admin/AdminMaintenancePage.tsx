@@ -348,11 +348,25 @@ const AdminMaintenancePage: React.FC = () => {
                         </td>
                         <td>
                           <div className="action-buttons" style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+                            {ticket.status === 'PENDING' && user?.role === 'ADMIN' && (
+                              <button className="btn btn-primary btn-sm" onClick={() => openAssignModal(ticket)}>Giao việc</button>
+                            )}
                             {ticket.status === 'ASSIGNED' && (
-                              <button className="btn btn-success btn-sm" onClick={() => handleStartRepairing(ticket.id)}>Bắt đầu</button>
+                              <>
+                                {user?.role === 'ADMIN' && (
+                                  <button className="btn btn-outline btn-sm" onClick={() => openAssignModal(ticket)}>Đổi người</button>
+                                )}
+                                {user?.role === 'STAFF' && ticket.staffId === user?.id && (
+                                  <button className="btn btn-success btn-sm" onClick={() => handleStartRepairing(ticket.id)}>Bắt đầu</button>
+                                )}
+                              </>
                             )}
                             {ticket.status === 'IN_PROGRESS' && (
-                              <button className="btn btn-success btn-sm" onClick={() => openStatusModal(ticket, 'RESOLVED')}>Hoàn tất</button>
+                              <>
+                                {user?.role === 'STAFF' && ticket.staffId === user?.id && (
+                                  <button className="btn btn-success btn-sm" onClick={() => openStatusModal(ticket, 'RESOLVED')}>Hoàn tất</button>
+                                )}
+                              </>
                             )}
                           </div>
                         </td>
@@ -587,39 +601,13 @@ const AdminMaintenancePage: React.FC = () => {
 
                   {/* Actions inside Card */}
                   <div className="ticket-card__actions">
-                    {ticket.status === 'PENDING' && (
-                      <button
-                        className="btn-card btn-card--primary"
-                        onClick={() => openAssignModal(ticket)}
-                      >
-                        Giao việc
-                      </button>
-                    )}
-
-                    {ticket.status === 'ASSIGNED' && (
+                    {ticket.status === 'PENDING' && user?.role === 'ADMIN' && (
                       <>
                         <button
-                          className="btn-card btn-card--secondary"
-                          onClick={() => handleStartRepairing(ticket.id)}
-                        >
-                          Bắt đầu sửa
-                        </button>
-                        <button
-                          className="btn-card btn-card--outline"
+                          className="btn-card btn-card--primary"
                           onClick={() => openAssignModal(ticket)}
                         >
-                          Đổi người
-                        </button>
-                      </>
-                    )}
-
-                    {ticket.status === 'IN_PROGRESS' && (
-                      <>
-                        <button
-                          className="btn-card btn-card--success"
-                          onClick={() => openStatusModal(ticket, 'RESOLVED')}
-                        >
-                          Hoàn thành
+                          Giao việc
                         </button>
                         <button
                           className="btn-card btn-card--outline"
@@ -627,6 +615,56 @@ const AdminMaintenancePage: React.FC = () => {
                         >
                           Hủy yêu cầu
                         </button>
+                      </>
+                    )}
+
+                    {ticket.status === 'ASSIGNED' && (
+                      <>
+                        {user?.role === 'STAFF' && ticket.staffId === user?.id && (
+                          <button
+                            className="btn-card btn-card--secondary"
+                            onClick={() => handleStartRepairing(ticket.id)}
+                          >
+                            Bắt đầu sửa
+                          </button>
+                        )}
+                        {user?.role === 'ADMIN' && (
+                          <>
+                            <button
+                              className="btn-card btn-card--outline"
+                              onClick={() => openAssignModal(ticket)}
+                            >
+                              Đổi người
+                            </button>
+                            <button
+                              className="btn-card btn-card--outline"
+                              onClick={() => openStatusModal(ticket, 'CANCELLED')}
+                            >
+                              Hủy yêu cầu
+                            </button>
+                          </>
+                        )}
+                      </>
+                    )}
+
+                    {ticket.status === 'IN_PROGRESS' && (
+                      <>
+                        {user?.role === 'STAFF' && ticket.staffId === user?.id && (
+                          <button
+                            className="btn-card btn-card--success"
+                            onClick={() => openStatusModal(ticket, 'RESOLVED')}
+                          >
+                            Hoàn thành
+                          </button>
+                        )}
+                        {(user?.role === 'ADMIN' || (user?.role === 'STAFF' && ticket.staffId === user?.id)) && (
+                          <button
+                            className="btn-card btn-card--outline"
+                            onClick={() => openStatusModal(ticket, 'CANCELLED')}
+                          >
+                            Hủy yêu cầu
+                          </button>
+                        )}
                       </>
                     )}
 

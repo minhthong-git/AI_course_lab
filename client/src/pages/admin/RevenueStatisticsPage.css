@@ -245,3 +245,82 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ── Tab Navigation ───────────────────────────────────────────── */
+.stats-tabs {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stats-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px 12px 0 0;
+  color: #94a3b8;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.stats-tab-btn:hover {
+  color: #fff;
+  background: rgba(51, 65, 85, 0.6);
+}
+
+.stats-tab-btn.active {
+  background: linear-gradient(135deg, rgba(91, 95, 239, 0.25) 0%, rgba(30, 41, 59, 0.95) 100%);
+  border-color: rgba(91, 95, 239, 0.5);
+  border-bottom-color: transparent;
+  color: #fff;
+  box-shadow: 0 -4px 15px -3px rgba(91, 95, 239, 0.25);
+}
+
+/* ── Building Occupancy Cards ─────────────────────────────────── */
+.building-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+.building-stat-card {
+  background: rgba(30, 41, 59, 0.65);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.building-stat-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(91, 95, 239, 0.4);
+  box-shadow: 0 12px 25px -5px rgba(0, 0, 0, 0.3), 0 0 15px rgba(91, 95, 239, 0.15);
+}
+
+.progress-bar-bg {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+

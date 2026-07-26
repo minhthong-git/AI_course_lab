@@ -282,6 +282,11 @@ export class BillingService {
     let totalInvoices = invoices.length;
     let overdueInvoices = 0;
 
+    let totalRoomFee = 0;
+    let totalElectricityFee = 0;
+    let totalWaterFee = 0;
+    let totalServiceFee = 0;
+
     const monthlyMap: Record<string, number> = {};
     const yearlyMap: Record<number, number> = {};
     const statusMap: Record<string, { amount: number; count: number }> = {};
@@ -303,6 +308,10 @@ export class BillingService {
       totalRevenue += amount;
       if (status === 'PAID') {
         paidRevenue += amount;
+        totalRoomFee += inv.roomFee || 0;
+        totalElectricityFee += inv.electricityFee || 0;
+        totalWaterFee += inv.waterFee || 0;
+        totalServiceFee += inv.serviceFee || 0;
       } else {
         unpaidRevenue += amount;
       }
@@ -364,6 +373,205 @@ export class BillingService {
       revenueGrowthPercent = 100;
     }
 
+    const revenueBreakdown = {
+      roomFee: totalRoomFee,
+      electricityFee: totalElectricityFee,
+      waterFee: totalWaterFee,
+      serviceFee: totalServiceFee,
+    };
+
+    // ── 1. Student Statistics & Gender Distribution ─────────────────────────
+    const students = await prisma.student.findMany({
+      select: { gender: true, status: true, faculty: true },
+    });
+    const totalStudents = students.length;
+    const activeStudents = students.filter(s => s.status === 'ACTIVE').length;
+    const inactiveStudents = totalStudents - activeStudents;
+
+    const contractsCount = await prisma.contract.count();
+
+    const genderCountMap: Record<string, number> = { MALE: 0, FEMALE: 0, OTHER: 0 };
+    const facultyMap: Record<string, number> = {};
+
+    students.forEach(s => {
+      const g = s.gender ? s.gender.toUpperCase() : 'OTHER';
+      genderCountMap[g] = (genderCountMap[g] || 0) + 1;
+
+      const f = (s.faculty && s.faculty.trim()) ? s.faculty.trim() : 'Khoa Khác / Chưa chọn';
+      facultyMap[f] = (facultyMap[f] || 0) + 1;
+    });
+
+    const genderLabelMap: Record<string, string> = {
+      MALE: 'Nam',
+      FEMALE: 'Nữ',
+      OTHER: 'Khác',
+    };
+
+    const genderDistribution = Object.entries(genderCountMap).map(([key, count]) => ({
+      gender: genderLabelMap[key] || key,
+      count,
+      percentage: totalStudents > 0 ? Math.round((count / totalStudents) * 1000) / 10 : 0,
+    }));
+
+    const facultyStats = Object.entries(facultyMap)
+      .map(([faculty, count]) => ({
+        faculty,
+        count,
+        percentage: totalStudents > 0 ? Math.round((count / totalStudents) * 1000) / 10 : 0,
+      }))
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 8); // top 8 faculties
+
+    const studentStats = {
+      totalStudents,
+      activeStudents,
+      inactiveStudents,
+      totalRegistrations: contractsCount,
+      genderDistribution,
+      facultyStats,
+    };
+
+    // ── 2. Building Statistics & Occupancy ──────────────────────────────────
+    const buildingsData = await prisma.building.findMany({
+      include: {
+        rooms: {
+          include: {
+            beds: true,
+          },
+        },
+      },
+    });
+
+    const buildingStats = buildingsData.map(b => {
+      const totalRooms = b.rooms.length;
+      let totalBeds = 0;
+      let occupiedBeds = 0;
+      let availableBeds = 0;
+      let maintenanceBeds = 0;
+
+      b.rooms.forEach(r => {
+        totalBeds += r.beds.length;
+        r.beds.forEach(bed => {
+          if (bed.status === 'OCCUPIED') occupiedBeds++;
+          else if (bed.status === 'MAINTENANCE') maintenanceBeds++;
+          else availableBeds++;
+        });
+      });
+
+      const occupancyRate = totalBeds > 0 ? Math.round((occupiedBeds / totalBeds) * 1000) / 10 : 0;
+      return {
+        id: b.id,
+        name: b.name,
+        genderType: b.genderType === 'MALE' ? 'Ký túc xá Nam' : b.genderType === 'FEMALE' ? 'Ký túc xá Nữ' : 'Hỗn hợp',
+        totalRooms,
+        totalBeds,
+        occupiedBeds,
+        availableBeds,
+        maintenanceBeds,
+        occupancyRate,
+      };
+    });
+
+    // ── 3. Room Type Statistics ─────────────────────────────────────────────
+    const roomTypeMap: Record<string, { roomsCount: number; bedsCount: number; occupiedBeds: number }> = {
+      SMALL: { roomsCount: 0, bedsCount: 0, occupiedBeds: 0 },
+      STANDARD: { roomsCount: 0, bedsCount: 0, occupiedBeds: 0 },
+      LARGE: { roomsCount: 0, bedsCount: 0, occupiedBeds: 0 },
+    };
+    const roomTypeLabelMap: Record<string, string> = {
+      SMALL: 'Phòng Nhỏ (2-4 giường)',
+      STANDARD: 'Phòng Tiêu chuẩn (4-6 giường)',
+      LARGE: 'Phòng Đông (8+ giường)',
+    };
+
+    buildingsData.forEach(b => {
+      b.rooms.forEach(r => {
+        const typeKey = r.type || 'STANDARD';
+        if (!roomTypeMap[typeKey]) roomTypeMap[typeKey] = { roomsCount: 0, bedsCount: 0, occupiedBeds: 0 };
+        roomTypeMap[typeKey].roomsCount++;
+        roomTypeMap[typeKey].bedsCount += r.beds.length;
+        roomTypeMap[typeKey].occupiedBeds += r.beds.filter(bed => bed.status === 'OCCUPIED').length;
+      });
+    });
+
+    const roomTypeStats = Object.entries(roomTypeMap).map(([type, stats]) => ({
+      type,
+      label: roomTypeLabelMap[type] || type,
+      ...stats,
+      occupancyRate: stats.bedsCount > 0 ? Math.round((stats.occupiedBeds / stats.bedsCount) * 1000) / 10 : 0,
+    }));
+
+    // ── 4. Contract & Residency Statistics ──────────────────────────────────
+    const contractsData = await prisma.contract.findMany({
+      include: {
+        student: { select: { fullName: true, studentCode: true, phone: true } },
+        bed: { include: { room: { include: { building: { select: { name: true } } } } } },
+      },
+    });
+
+    const totalContracts = contractsData.length;
+    const activeContracts = contractsData.filter(c => c.status === 'ACTIVE').length;
+    const expiredContracts = contractsData.filter(c => c.status === 'EXPIRED' || c.status === 'TERMINATED').length;
+    const pendingContracts = contractsData.filter(c => c.status === 'PENDING' || c.status === 'AWAITING_PAYMENT').length;
+
+    const durationMap: Record<string, number> = {
+      'Dưới 3 tháng (Ngắn hạn)': 0,
+      '3 - 6 tháng (Học kỳ)': 0,
+      '6 - 10 tháng (Năm học)': 0,
+      'Trên 10 tháng (Dài hạn)': 0,
+    };
+
+    contractsData.forEach(c => {
+      const start = new Date(c.startDate).getTime();
+      const end = new Date(c.endDate).getTime();
+      const months = (end - start) / (1000 * 60 * 60 * 24 * 30);
+      if (months < 3) durationMap['Dưới 3 tháng (Ngắn hạn)']++;
+      else if (months <= 6) durationMap['3 - 6 tháng (Học kỳ)']++;
+      else if (months <= 10) durationMap['6 - 10 tháng (Năm học)']++;
+      else durationMap['Trên 10 tháng (Dài hạn)']++;
+    });
+
+    const contractDurationStats = Object.entries(durationMap).map(([label, count]) => ({
+      label,
+      count,
+      percentage: totalContracts > 0 ? Math.round((count / totalContracts) * 1000) / 10 : 0,
+    }));
+
+    const nowTime = new Date().getTime();
+    const expiringList = contractsData
+      .filter(c => c.status === 'ACTIVE')
+      .sort((a, b) => new Date(a.endDate).getTime() - new Date(b.endDate).getTime())
+      .slice(0, 10)
+      .map(c => {
+        const end = new Date(c.endDate).getTime();
+        const diffDays = Math.ceil((end - nowTime) / (1000 * 60 * 60 * 24));
+        return {
+          id: c.id,
+          studentName: c.student?.fullName || 'N/A',
+          studentCode: c.student?.studentCode || 'N/A',
+          phone: c.student?.phone || 'Chưa cập nhật',
+          roomNumber: c.bed?.room?.roomNumber || 'N/A',
+          buildingName: c.bed?.room?.building?.name || 'N/A',
+          startDate: c.startDate,
+          endDate: c.endDate,
+          daysRemaining: diffDays,
+          status: c.status,
+          monthlyFee: c.monthlyFee || c.price || 0,
+        };
+      });
+
+    const expiringSoonCount = expiringList.filter(c => c.daysRemaining >= 0 && c.daysRemaining <= 30).length;
+
+    const contractStats = {
+      totalContracts,
+      activeContracts,
+      expiredContracts,
+      pendingContracts,
+      expiringSoonCount,
+      contractDurationStats,
+      expiringList,
+    };
+
     return {
       totalRevenue,
       paidRevenue,
@@ -375,6 +583,11 @@ export class BillingService {
       yearlyRevenue,
       revenueByStatus,
       revenueByRoom,
+      revenueBreakdown,
+      studentStats,
+      buildingStats,
+      roomTypeStats,
+      contractStats,
     };
   }
 

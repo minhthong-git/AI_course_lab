@@ -246,7 +246,7 @@ async function main() {
     const endDate = new Date(startDate);
     endDate.setMonth(endDate.getMonth() + 6);
 
-    const contract = await prisma.contract.create({
+    await prisma.contract.create({
       data: {
         studentId: student.id,
         bedId: bed.id,
@@ -328,7 +328,7 @@ async function main() {
         await prisma.paymentTransaction.create({
           data: {
             invoiceId: invoice.id,
-            userId: students[0].userId, // just use the first student as the payer
+            userId: students[0].userId!, // just use the first student as the payer
             amount: totalAmount,
             provider: 'PAYOS',
             providerTransactionId: `TXN-${invoice.id.substring(0,8).toUpperCase()}`,

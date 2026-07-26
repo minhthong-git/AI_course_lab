@@ -248,7 +248,7 @@ const InvoiceDetailPage: React.FC = () => {
 
           {/* Tenant Information Details */}
           <div className="bg-slate-850/20 border border-slate-800 rounded-2xl p-6 space-y-4">
-            <h3 className="text-xs font-bold text-slate-400 uppercase tracking-wider">Thông tin khách thuê</h3>
+            <h3 className="text-xs font-bold text-slate-400 uppercase tracking-wider">Thông tin sinh viên thuê</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-xs">
               <div className="space-y-1">
                 <span className="text-slate-500 block">Sinh viên</span>
@@ -396,7 +396,7 @@ const InvoiceDetailPage: React.FC = () => {
             
             <div className="grid grid-cols-2 gap-12 text-center text-slate-400">
               <div className="space-y-10">
-                <span className="font-bold block">Khách thuê phòng</span>
+                <span className="font-bold block">Sinh viên thuê phòng</span>
                 <span className="text-slate-600 italic block">(Ký và ghi rõ họ tên)</span>
               </div>
               <div className="space-y-10">

@@ -182,7 +182,7 @@ const AdminInvoicesPage: React.FC = () => {
         <div>
           <h1 className="text-3xl font-extrabold text-white tracking-tight">Hóa đơn & Tiện ích</h1>
           <p className="text-slate-400 text-sm mt-1">
-            Ghi điện nước hàng tháng, lập hóa đơn tự động và theo dõi các khoản nợ khách thuê.
+            Ghi điện nước hàng tháng, lập hóa đơn tự động và theo dõi các khoản nợ sinh viên thuê.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-3">

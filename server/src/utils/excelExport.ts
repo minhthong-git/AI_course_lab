@@ -5,7 +5,7 @@ export const exportInvoiceHistory = (res: Response, invoices: any[], filename = 
   const data = invoices.map((inv) => ({
     'Mã Hóa đơn': inv.id,
     'Số phòng': inv.room?.roomNumber || 'N/A',
-    'Tên Khách thuê': inv.contract?.user?.fullName || 'N/A',
+    'Tên Sinh viên thuê': inv.contract?.user?.fullName || 'N/A',
     'Mã sinh viên': inv.contract?.user?.studentId || 'N/A',
     'Tháng': inv.billingMonth,
     'Năm': inv.billingYear,

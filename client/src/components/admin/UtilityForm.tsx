@@ -209,7 +209,7 @@ export const UtilityForm: React.FC<UtilityFormProps> = ({
               const contract = contracts.find((c) => c.roomId === r.id && c.status === 'ACTIVE');
               return (
                 <option key={r.id} value={r.id}>
-                  Phòng {r.roomNumber} - Khách thuê: {contract?.user?.fullName || 'N/A'}
+                  Phòng {r.roomNumber} - Sinh viên thuê: {contract?.user?.fullName || 'N/A'}
                 </option>
               );
             })}

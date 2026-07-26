@@ -17,7 +17,6 @@ export const InvoiceTable: React.FC<InvoiceTableProps> = ({
   isAdmin,
   onViewDetail,
   onMarkAsPaid,
-  onDelete,
   currentPage,
   totalPages,
   onPageChange,
@@ -29,7 +28,7 @@ export const InvoiceTable: React.FC<InvoiceTableProps> = ({
           <thead>
             <tr className="border-b border-slate-700/50 text-slate-400 text-xs font-semibold uppercase tracking-wider bg-slate-800/80">
               <th className="px-6 py-4">Phòng</th>
-              <th className="px-6 py-4">Khách thuê</th>
+              <th className="px-6 py-4">Sinh viên thuê</th>
               <th className="px-6 py-4">Kỳ hóa đơn</th>
               <th className="px-6 py-4">Tổng tiền</th>
               <th className="px-6 py-4">Hạn đóng</th>

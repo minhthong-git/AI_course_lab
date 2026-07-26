@@ -70,6 +70,16 @@ export class NotificationService {
     return this.sendToMany(userIds, input);
   }
 
+  // ── Broadcast đến tất cả ADMIN ──────────────────────────────
+  async sendToAdmins(input: Omit<CreateNotificationInput, 'userId'>) {
+    const adminUsers = await prisma.user.findMany({
+      where: { role: 'ADMIN' },
+      select: { id: true },
+    });
+    const userIds = adminUsers.map((u) => u.id);
+    return this.sendToMany(userIds, input);
+  }
+
   // ── Lấy danh sách notification của user ──────────────────────
   async getByUserId(userId: string, options: { page?: number; limit?: number; isRead?: boolean }) {
     return this.repository.findByUserId(userId, options);

@@ -83,4 +83,70 @@ export interface RevenueStatisticsDto {
     roomNumber: string;
     amount: number;
   }[];
+  studentStats?: {
+    totalStudents: number;
+    activeStudents: number;
+    inactiveStudents: number;
+    totalRegistrations: number;
+    genderDistribution: {
+      gender: string;
+      count: number;
+      percentage: number;
+    }[];
+    facultyStats: {
+      faculty: string;
+      count: number;
+      percentage: number;
+    }[];
+  };
+  buildingStats?: {
+    id: string;
+    name: string;
+    genderType: string;
+    totalRooms: number;
+    totalBeds: number;
+    occupiedBeds: number;
+    availableBeds: number;
+    maintenanceBeds: number;
+    occupancyRate: number;
+  }[];
+  contractStats?: {
+    totalContracts: number;
+    activeContracts: number;
+    expiredContracts: number;
+    pendingContracts: number;
+    expiringSoonCount: number;
+    contractDurationStats: {
+      label: string;
+      count: number;
+      percentage: number;
+    }[];
+    expiringList: {
+      id: string;
+      studentName: string;
+      studentCode: string;
+      phone: string;
+      roomNumber: string;
+      buildingName: string;
+      startDate: Date | string;
+      endDate: Date | string;
+      daysRemaining: number;
+      status: string;
+      monthlyFee: number;
+    }[];
+  };
+  roomTypeStats?: {
+    type: string;
+    label: string;
+    roomsCount: number;
+    bedsCount: number;
+    occupiedBeds: number;
+    occupancyRate: number;
+  }[];
+  revenueBreakdown?: {
+    roomFee: number;
+    electricityFee: number;
+    waterFee: number;
+    serviceFee: number;
+  };
 }

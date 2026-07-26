@@ -226,7 +226,7 @@ const AdminRoomsPage: React.FC = () => {
           <div className="summary-pill">Phòng: <strong>{rooms.length}</strong></div>
           <div className="summary-pill">Giường: <strong>{totalBeds}</strong></div>
           <div className="summary-pill summary-pill--green">Trống: <strong>{availableBedsCount}</strong></div>
-          <div className="summary-pill summary-pill--red">Có khách: <strong>{occupiedBedsCount}</strong></div>
+          <div className="summary-pill summary-pill--red">Có sinh viên: <strong>{occupiedBedsCount}</strong></div>
           <div className="summary-pill summary-pill--yellow">Bảo trì: <strong>{maintenanceBedsCount}</strong></div>
           <div className="summary-pill">Lấp đầy: <strong>{totalBeds ? Math.round((occupiedBedsCount / totalBeds) * 100) : 0}%</strong></div>
         </div>
@@ -334,7 +334,7 @@ const AdminRoomsPage: React.FC = () => {
                         if (bed.status === 'OCCUPIED') {
                           statusClass = 'bed-status-item--occupied';
                           indicatorClass = 'bed-status-indicator--occupied';
-                          statusText = 'Có khách';
+                          statusText = 'Có sinh viên';
                         } else if (bed.status === 'MAINTENANCE') {
                           statusClass = 'bed-status-item--maintenance';
                           indicatorClass = 'bed-status-indicator--maintenance';

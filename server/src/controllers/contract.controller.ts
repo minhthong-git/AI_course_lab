@@ -365,9 +365,8 @@ export const cancelContract = async (req: Request, res: Response, next: NextFunc
     if (!contract) throw new AppError('Hợp đồng không tồn tại', 404);
     
     // Check if the current user is the owner
-    // @ts-ignore
     const user = req.user;
-    if (user.role === 'STUDENT' && contract.student?.userId !== user.sub) {
+    if (user && user.role === 'STUDENT' && contract.student?.userId !== user.sub) {
       throw new AppError('Không có quyền hủy hợp đồng này', 403);
     }
 

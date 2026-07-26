@@ -22,7 +22,7 @@ const EMPTY_FORM: BedFormData = {
 
 const STATUS_LABEL: Record<BedStatus, string> = {
   AVAILABLE: 'Trống',
-  OCCUPIED: 'Có khách',
+  OCCUPIED: 'Có sinh viên',
   MAINTENANCE: 'Bảo trì',
 };
 
@@ -198,7 +198,7 @@ const AdminBedsPage: React.FC = () => {
         <div className="occupancy-summary">
           <div className="summary-pill">Tổng: <strong>{total}</strong></div>
           <div className="summary-pill summary-pill--green">Trống: <strong>{available}</strong></div>
-          <div className="summary-pill summary-pill--red">Có khách: <strong>{occupied}</strong></div>
+          <div className="summary-pill summary-pill--red">Có sinh viên: <strong>{occupied}</strong></div>
           <div className="summary-pill summary-pill--yellow">Bảo trì: <strong>{maintenance}</strong></div>
         </div>
 
@@ -227,7 +227,7 @@ const AdminBedsPage: React.FC = () => {
               <select value={filterStatus} onChange={(e) => { setFilterStatus(e.target.value); setPage(1); }}>
                 <option value="">Trạng thái (Tất cả)</option>
                 <option value="AVAILABLE">Trống</option>
-                <option value="OCCUPIED">Có khách</option>
+                <option value="OCCUPIED">Có sinh viên</option>
                 <option value="MAINTENANCE">Bảo trì</option>
               </select>
             </div>
@@ -395,7 +395,7 @@ const AdminBedsPage: React.FC = () => {
                   onChange={(e) => setForm((f) => ({ ...f, status: e.target.value as BedStatus }))}
                 >
                   <option value="AVAILABLE">Trống</option>
-                  <option value="OCCUPIED">Có khách</option>
+                  <option value="OCCUPIED">Có sinh viên</option>
                   <option value="MAINTENANCE">Bảo trì</option>
                 </select>
               </div>
