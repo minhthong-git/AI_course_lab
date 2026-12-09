@@ -1,6 +1,8 @@
 # Lab 4 — Đối thủ máy và quyết định chiến thuật
 
-Nhánh tương ứng `lab-4`. Đọc [Lab 2](../lab-2/README.md) và [Lab 3](../lab-3/README.md) trước khi phân tích bot.
+Nhánh tương ứng `lab-4`. Đọc [Lab 2](https://github.com/minhthong-git/AI_course_lab/blob/lab-2/lab-2/README.md) và [Lab 3](https://github.com/minhthong-git/AI_course_lab/blob/lab-3/lab-3/README.md) trước khi phân tích bot.
+
+Các lệnh dùng thư mục mã game riêng được tạo theo [Lab 1](https://github.com/minhthong-git/AI_course_lab/blob/lab-1/lab-1/README.md). Bắt đầu từ thư mục gốc của repo lab, trừ khi bước đó ghi rõ thư mục khác.
 
 ## Mục tiêu
 
@@ -10,12 +12,12 @@ Nhánh tương ứng `lab-4`. Đọc [Lab 2](../lab-2/README.md) và [Lab 3](../
 
 ## Thực hành
 
-1. Đọc `chooseBotAction` trong [bot.ts](../mach-gioi/src/game/bot.ts). Ghi đầu vào, đầu ra và phần gọi [engine.ts](../mach-gioi/src/game/engine.ts).
-2. Chạy kiểm thử bot. Trong [bot.test.ts](../mach-gioi/src/game/bot.test.ts), chọn một thế bot thắng và một thế cần kỹ năng can thiệp vào hai điểm. Giải thích điều gì xảy ra nếu bot chỉ đặt một quân.
+1. Đọc `chooseBotAction` trong [bot.ts](https://github.com/minhthong-git/AI_course_lab/blob/mach-gioi/mach-gioi/src/game/bot.ts). Ghi đầu vào, đầu ra và phần gọi [engine.ts](https://github.com/minhthong-git/AI_course_lab/blob/mach-gioi/mach-gioi/src/game/engine.ts).
+2. Chạy kiểm thử bot. Trong [bot.test.ts](https://github.com/minhthong-git/AI_course_lab/blob/mach-gioi/mach-gioi/src/game/bot.test.ts), chọn một thế bot thắng và một thế cần kỹ năng can thiệp vào hai điểm. Giải thích điều gì xảy ra nếu bot chỉ đặt một quân.
 3. Chơi một ván **Đấu luyện**. Ghi ít nhất hai nước của bot cùng lý do khả dĩ dựa trên thế cờ quan sát được. Phân biệt quan sát với suy đoán về cách bot chấm điểm.
 
 ```powershell
-cd mach-gioi
+cd ../AI_course_lab-game/mach-gioi
 npm test -- src/game/bot.test.ts
 ```
 
