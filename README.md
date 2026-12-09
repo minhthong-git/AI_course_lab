@@ -18,4 +18,4 @@ Tài liệu dự án:
 - [Plan.md](./Plan.md): lộ trình và trạng thái triển khai.
 - [Claude.md](./Claude.md): quy chuẩn phát triển, kiểm thử, sửa lỗi và chống trùng code.
 
-Nhánh phát triển: `huy`. Phiên bản đầu phục vụ chơi thử và đánh giá; chưa tuyên bố cân bằng hoặc đạt các cổng thử nghiệm với người chơi thật.
+Nhánh `mach-gioi` chứa mã nguồn và tài liệu của game. Danh sách các nhánh thực hành nằm trong [mục lục học phần](https://github.com/minhthong-git/AI_course_lab/tree/huy).
