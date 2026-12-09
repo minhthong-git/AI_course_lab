@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
-import { ArrowLeft, BookOpen, Check, ChevronRight, CircleHelp, Compass, Crown, Flag, Gem, Home, Leaf, LockKeyhole, Moon, Move, RotateCcw, Settings2, Shield, Sparkles, Swords, Volume2, VolumeX, X as CloseIcon } from 'lucide-react';
+import { ArrowLeft, BookOpen, Check, CircleHelp, Compass, Crown, Flag, Gem, Home, Leaf, LockKeyhole, Moon, Move, RotateCcw, Settings2, Shield, Sparkles, Swords, Volume2, VolumeX, X as CloseIcon } from 'lucide-react';
 import { applyAction, canUseSkill, formatCell, getConduitOptions, getLegalActions, getSkillTargets } from './game/engine';
 import { chooseBotAction } from './game/bot';
 import { HEROES, STAGES, TALENTS } from './game/content';
