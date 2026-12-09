@@ -13,17 +13,18 @@ Nhánh tương ứng `lab-1`. Bài này làm quen với cấu trúc dự án và
 Cần Git, Node.js 24, npm và trình duyệt hiện đại. Chạy các lệnh sau từ thư mục gốc repo:
 
 ```powershell
-git switch lab-1
-cd mach-gioi
+git fetch origin
+git worktree add --detach ../AI_course_lab-game origin/mach-gioi
+cd ../AI_course_lab-game/mach-gioi
 npm ci
 npm run dev
 ```
 
-Nếu mới clone repo, chạy `git fetch origin` trước khi chuyển nhánh. Mở URL `Local` do Vite in ra. Nhấn `Ctrl+C` trong terminal để dừng server.
+Worktree đặt mã game ở thư mục bên cạnh repo. Nếu đã có worktree từ lần trước, dùng lại thư mục đó. Mở URL `Local` do Vite in ra. Nhấn `Ctrl+C` trong terminal để dừng server.
 
 ## Thực hành
 
-1. Đọc [hướng dẫn ứng dụng](../mach-gioi/README.md) và xác định vai trò của [App.tsx](../mach-gioi/src/App.tsx) và [engine.ts](../mach-gioi/src/game/engine.ts).
+1. Đọc [hướng dẫn ứng dụng](https://github.com/minhthong-git/AI_course_lab/blob/mach-gioi/mach-gioi/README.md) và xác định vai trò của [App.tsx](https://github.com/minhthong-git/AI_course_lab/blob/mach-gioi/mach-gioi/src/App.tsx) và [engine.ts](https://github.com/minhthong-git/AI_course_lab/blob/mach-gioi/mach-gioi/src/game/engine.ts).
 2. Chọn **Cùng bạn bè**, vào trận và đặt một ấn ở ô trống. Thử hủy một nước đang xem trước, sau đó chọn và xác nhận lại.
 3. Chạy `npm run typecheck` từ `mach-gioi/` để kiểm tra TypeScript.
 
@@ -33,4 +34,4 @@ Nếu mới clone repo, chạy `git fetch origin` trước khi chuyển nhánh. 
 - Mô tả kết quả bàn cờ trước và sau xác nhận. Hủy xem trước giữ nguyên bàn và lượt, xác nhận đặt đúng một ấn và chuyển lượt.
 - Ghi kết quả của `npm run typecheck`. Nếu lỗi, ghi thông báo đầu tiên và lệnh gây lỗi.
 
-Tiếp theo là Lab 2 trên nhánh `lab-2`.
+Tiếp theo là [Lab 2](https://github.com/minhthong-git/AI_course_lab/blob/lab-2/lab-2/README.md).
