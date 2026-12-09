@@ -1,6 +1,8 @@
 # Lab 6 — Lưu và khôi phục tiến trình
 
-Nhánh tương ứng `lab-6`. Đọc [Lab 5](../lab-5/README.md) để nắm dữ liệu trận và hành trình.
+Nhánh tương ứng `lab-6`. Đọc [Lab 5](https://github.com/minhthong-git/AI_course_lab/blob/lab-5/lab-5/README.md) để nắm dữ liệu trận và hành trình.
+
+Các lệnh dùng thư mục mã game riêng được tạo theo [Lab 1](https://github.com/minhthong-git/AI_course_lab/blob/lab-1/lab-1/README.md). Bắt đầu từ thư mục gốc của repo lab, trừ khi bước đó ghi rõ thư mục khác.
 
 ## Mục tiêu
 
@@ -11,11 +13,11 @@ Nhánh tương ứng `lab-6`. Đọc [Lab 5](../lab-5/README.md) để nắm d�
 ## Thực hành
 
 1. Mở game trong một hồ sơ trình duyệt thử nghiệm, đặt vài nước, ghi tọa độ và lượt. Tải lại trang và chọn **Tiếp tục**. So sánh bàn, lượt, nhân vật và tình trạng mạch.
-2. Đọc các hàm `saveRun`, `loadRun` và `validateRunState` trong [storage.ts](../mach-gioi/src/game/storage.ts). Xác định thứ tự ghi bản dự phòng và bản chính.
-3. Dùng [storage.test.ts](../mach-gioi/src/game/storage.test.ts) để kiểm tra JSON hỏng, phiên bản không tương thích và lỗi dung lượng. Thực hiện các ca dữ liệu lỗi trong test hoặc hồ sơ thử nghiệm riêng để giữ tiến trình đang chơi.
+2. Đọc các hàm `saveRun`, `loadRun` và `validateRunState` trong [storage.ts](https://github.com/minhthong-git/AI_course_lab/blob/mach-gioi/mach-gioi/src/game/storage.ts). Xác định thứ tự ghi bản dự phòng và bản chính.
+3. Dùng [storage.test.ts](https://github.com/minhthong-git/AI_course_lab/blob/mach-gioi/mach-gioi/src/game/storage.test.ts) để kiểm tra JSON hỏng, phiên bản không tương thích và lỗi dung lượng. Thực hiện các ca dữ liệu lỗi trong test hoặc hồ sơ thử nghiệm riêng để giữ tiến trình đang chơi.
 
 ```powershell
-cd mach-gioi
+cd ../AI_course_lab-game/mach-gioi
 npm test -- src/game/storage.test.ts
 ```
 
