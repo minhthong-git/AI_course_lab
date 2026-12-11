@@ -1,0 +1,13 @@
+{
+  "name": "smart-household-food-management",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:mobile": "npm run start -w frontend",
+    "dev:api": "npm run dev -w backend",
+    "typecheck": "npm run typecheck -w frontend && npm run typecheck -w backend"
+  }
+}

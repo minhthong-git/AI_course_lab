@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1460" viewBox="0 0 2300 1460">
+<rect width="100%" height="100%" fill="#f4f7fc"/>
+<rect x="40" y="200" width="2220" height="590" rx="14" fill="#edf2f8" stroke="#dce5ef"/>
+<text x="64" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#53657a">BUILD + DEPLOYMENT</text>
+<rect x="40" y="840" width="2220" height="500" rx="14" fill="#fff8ed" stroke="#ecd4ae"/>
+<text x="64" y="876" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#53657a">OPTIONAL DEVELOPMENT WORKFLOW</text>
+<polyline points="510,345 850,345" fill="none" stroke="#7950c9" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="850,345 838.0,350.0 838.0,340.0" fill="#7950c9"/>
+<polyline points="1400,345 1770,345" fill="none" stroke="#7950c9" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="1770,345 1758.0,350.0 1758.0,340.0" fill="#7950c9"/>
+<polyline points="510,575 850,575" fill="none" stroke="#7950c9" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="850,575 838.0,580.0 838.0,570.0" fill="#7950c9"/>
+<polyline points="1400,575 1770,575" fill="none" stroke="#7950c9" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="1770,575 1758.0,580.0 1758.0,570.0" fill="#7950c9"/>
+<polyline points="1990,420 1990,500" fill="none" stroke="#2563eb" stroke-width="2"/>
+<polygon points="1990,500 1985.0,488.0 1995.0,488.0" fill="#2563eb"/>
+<polygon points="1990,420 1995.0,432.0 1985.0,432.0" fill="#2563eb"/>
+<polyline points="1190,1000 1040,1000" fill="none" stroke="#b66017" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="1040,1000 1052.0,995.0 1052.0,1005.0" fill="#b66017"/>
+<polygon points="1190,1000 1178.0,1005.0 1178.0,995.0" fill="#b66017"/>
+<polyline points="1790,1000 1610,1000" fill="none" stroke="#b66017" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="1610,1000 1622.0,995.0 1622.0,1005.0" fill="#b66017"/>
+<polygon points="1790,1000 1778.0,1005.0 1778.0,995.0" fill="#b66017"/>
+<polyline points="280,1075 280,1190 1995,1190 1995,1075" fill="none" stroke="#b66017" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="1995,1075 2000.0,1087.0 1990.0,1087.0" fill="#b66017"/>
+<rect x="70" y="270" width="440" height="150" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="70" y="280" width="7" height="130" fill="#2563eb"/>
+<text x="92" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">WORKSPACE: FRONTEND</text>
+<text x="92" y="331" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Frontend source</text>
+<text x="92" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Expo / React Native / TypeScript</text>
+<text x="92" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">frontend/eas.json: dev / preview / prod</text>
+<rect x="850" y="270" width="550" height="150" rx="12" fill="#ffffff" stroke="#7950c9" stroke-width="1.5"/>
+<rect x="850" y="280" width="7" height="130" fill="#7950c9"/>
+<text x="872" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7950c9">BUILD TIME</text>
+<text x="872" y="331" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">EAS Build</text>
+<text x="872" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Configured native build profiles</text>
+<text x="872" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Produces development / release artifacts</text>
+<rect x="1770" y="270" width="440" height="150" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="1770" y="280" width="7" height="130" fill="#2563eb"/>
+<text x="1792" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">DISTRIBUTED ARTIFACT</text>
+<text x="1792" y="331" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Android / iOS app</text>
+<text x="1792" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Installed native application</text>
+<text x="1792" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Calls the backend API at runtime</text>
+<rect x="70" y="500" width="440" height="150" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="70" y="510" width="7" height="130" fill="#2563eb"/>
+<text x="92" y="528" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">WORKSPACE: BACKEND</text>
+<text x="92" y="561" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Backend source</text>
+<text x="92" y="592" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Node.js / Express / TypeScript</text>
+<text x="92" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">backend/src/server.ts entry point</text>
+<rect x="850" y="500" width="550" height="150" rx="12" fill="#ffffff" stroke="#7950c9" stroke-width="1.5"/>
+<rect x="850" y="510" width="7" height="130" fill="#7950c9"/>
+<text x="872" y="528" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7950c9">PROJECT SCRIPTS</text>
+<text x="872" y="561" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">TypeScript build</text>
+<text x="872" y="592" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">npm run build → tsc → dist</text>
+<text x="872" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">npm start → node dist/server.js</text>
+<rect x="1770" y="500" width="440" height="150" rx="12" fill="#ffffff" stroke="#14283f" stroke-width="1.5"/>
+<rect x="1770" y="510" width="7" height="130" fill="#14283f"/>
+<text x="1792" y="528" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#14283f">DEPLOYED: USER CONFIRMED</text>
+<text x="1792" y="561" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Render Web Service</text>
+<text x="1792" y="592" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Runs the Node / Express application</text>
+<text x="1792" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">PORT env • managed service adapters</text>
+<rect x="70" y="925" width="420" height="150" rx="12" fill="#ffffff" stroke="#b66017" stroke-width="1.5"/>
+<rect x="70" y="935" width="7" height="130" fill="#b66017"/>
+<text x="92" y="953" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#b66017">DEVELOPER MACHINE</text>
+<text x="92" y="986" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Expo / Metro dev server</text>
+<text x="92" y="1017" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Delivers the development JS bundle</text>
+<text x="92" y="1043" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">LAN or Expo development tunnel</text>
+<rect x="620" y="925" width="420" height="150" rx="12" fill="#ffffff" stroke="#14283f" stroke-width="1.5"/>
+<rect x="620" y="935" width="7" height="130" fill="#14283f"/>
+<text x="642" y="953" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#14283f">DEVELOPER MACHINE</text>
+<text x="642" y="986" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Local Express API</text>
+<text x="642" y="1017" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">npm run dev • default port 4000</text>
+<text x="642" y="1043" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Separate from the Expo bundle server</text>
+<rect x="1190" y="925" width="420" height="150" rx="12" fill="#ffffff" stroke="#b66017" stroke-width="1.5" stroke-dasharray="8 5"/>
+<rect x="1190" y="935" width="7" height="130" fill="#b66017"/>
+<text x="1212" y="953" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#b66017">DEVELOPMENT ONLY</text>
+<text x="1212" y="986" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Optional API tunnel</text>
+<text x="1212" y="1017" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Public HTTPS → local API port</text>
+<text x="1212" y="1043" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">ngrok / localtunnel / Pinggy evidence</text>
+<rect x="1790" y="925" width="420" height="150" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="1790" y="935" width="7" height="130" fill="#2563eb"/>
+<text x="1812" y="953" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">TEST CLIENT</text>
+<text x="1812" y="986" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Test phone / browser</text>
+<text x="1812" y="1017" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">EXPO_PUBLIC_API_URL selects API</text>
+<text x="1812" y="1043" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Bundle server and API are distinct</text>
+<text x="60" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#087f75">FRESHFRIENDS  /  SYSTEM ARCHITECTURE</text>
+<text x="60" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#14283f">Build, Deployment &amp; Development Access</text>
+<text x="60" y="143" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">EAS is a build/distribution service. Render hosts the running backend. Tunnels are optional development access.</text>
+<text x="60" y="1414" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#53657a">Source audit: 12 Nov 2026  |  Render and Brevo confirmed by project owner  |  No live service or deployment inspection</text>
+<text x="70" y="712" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">EAS profiles are present; build / store submission history was not inspected. No Google Cloud Build or CI deployment configuration was found.</text>
+<text x="70" y="739" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">The same frontend supports Expo Web. Its production hosting location is not specified; do not infer Vercel, Netlify or Render static hosting.</text>
+<text x="70" y="1267" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">Tunnels do not sit in the production Render request path. A public backend endpoint is needed for payment webhooks.</text>
+<text x="70" y="1293" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">Dependencies and local logs show supported development tools; they do not prove that a particular tunnel is currently running.</text>
+<rect x="580" y="309" width="220" height="30" rx="5" fill="white"/>
+<text x="690.0" y="329" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#7950c9">Submit source</text>
+<rect x="1470" y="309" width="240" height="30" rx="5" fill="white"/>
+<text x="1590.0" y="329" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#7950c9">Build artifact / install</text>
+<rect x="600" y="539" width="160" height="30" rx="5" fill="white"/>
+<text x="680.0" y="559" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#7950c9">Compile</text>
+<rect x="1470" y="539" width="240" height="30" rx="5" fill="white"/>
+<text x="1590.0" y="559" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#7950c9">Run compiled API</text>
+<rect x="2015" y="448" width="150" height="30" rx="5" fill="white"/>
+<text x="2090.0" y="468" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">HTTPS /api</text>
+<rect x="1070" y="960" width="100" height="30" rx="5" fill="white"/>
+<text x="1120.0" y="980" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#b66017">HTTP</text>
+<rect x="1640" y="960" width="120" height="30" rx="5" fill="white"/>
+<text x="1700.0" y="980" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#b66017">HTTPS</text>
+<rect x="850" y="1150" width="340" height="30" rx="5" fill="white"/>
+<text x="1020.0" y="1170" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#b66017">Expo development JS bundle</text>
+</svg>

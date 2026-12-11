@@ -1,0 +1,53 @@
+{
+  "name": "backend",
+  "private": true,
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "seed:food-categories": "tsx src/seeders/foodCategoryMetadata.ts",
+    "migrate:nutrition": "tsx src/migrations/normalizeNutritionFacts.ts",
+    "migrate:meal-plans": "tsx src/migrations/normalizeMealPlans.ts",
+    "test:schedule": "tsx --test src/utils/mealSchedule.test.ts",
+    "test:scan": "tsx --test src/utils/scanPayload.test.ts src/utils/receiptRecognition.test.ts src/services/scanJobManager.test.ts src/utils/storageGuidance.test.ts",
+    "test:schedule:db": "tsx src/tests/mealPlanPersistence.integration.ts",
+    "smtp:verify": "tsx src/scripts/verifySmtp.ts",
+    "eval:food-category": "tsx src/scripts/evaluateFoodCategoryClassifier.ts",
+    "eval:recipe-generation": "tsx src/scripts/evaluateRecipeGeneration.ts",
+    "train:food-category-model": "tsx src/scripts/trainFoodCategoryClassifier.ts",
+    "build:recipe-tuning-data": "tsx src/scripts/buildRecipeTuningDataset.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@payos/node": "2.0.5",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.0.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "localtunnel": "^2.0.2",
+    "mongodb": "^7.2.0",
+    "mongoose": "^9.6.3",
+    "morgan": "^1.10.0",
+    "multer": "^2.2.0",
+    "nodemailer": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/localtunnel": "^2.0.4",
+    "@types/morgan": "^1.9.9",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^22.10.0",
+    "@types/nodemailer": "^8.0.1",
+    "nodemon": "^3.1.4",
+    "tsx": "^4.19.2",
+    "typescript": "^6.0.3"
+  }
+}

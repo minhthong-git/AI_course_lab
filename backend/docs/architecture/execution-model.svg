@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1600" viewBox="0 0 2300 1600">
+<rect width="100%" height="100%" fill="#f4f7fc"/>
+<rect x="590" y="195" width="970" height="875" rx="14" fill="#eaf1ff" stroke="#bfd0f3"/>
+<text x="614" y="231" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#53657a">RENDER  /  SAME NODE.JS PROCESS</text>
+<rect x="40" y="1135" width="2220" height="335" rx="14" fill="#f0ecfa" stroke="#d6c9ec"/>
+<text x="64" y="1171" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#53657a">SAME API PROCESS  /  NOTIFICATION TIMER</text>
+<polyline points="440,360 640,360" fill="none" stroke="#2563eb" stroke-width="2"/>
+<polygon points="640,360 628.0,365.0 628.0,355.0" fill="#2563eb"/>
+<polygon points="440,360 452.0,355.0 452.0,365.0" fill="#2563eb"/>
+<polyline points="1030,360 1110,360" fill="none" stroke="#b66017" stroke-width="2"/>
+<polygon points="1110,360 1098.0,365.0 1098.0,355.0" fill="#b66017"/>
+<polyline points="1305,495 1305,590" fill="none" stroke="#b66017" stroke-width="2"/>
+<polygon points="1305,590 1300.0,578.0 1310.0,578.0" fill="#b66017"/>
+<polyline points="1500,675 1760,675" fill="none" stroke="#7950c9" stroke-width="2"/>
+<polygon points="1760,675 1748.0,680.0 1748.0,670.0" fill="#7950c9"/>
+<polygon points="1500,675 1512.0,670.0 1512.0,680.0" fill="#7950c9"/>
+<polyline points="1110,675 1030,675" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1030,675 1042.0,670.0 1042.0,680.0" fill="#087f75"/>
+<polyline points="835,770 835,795 1660,795 1660,945 1760,945" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1760,945 1748.0,950.0 1748.0,940.0" fill="#087f75"/>
+<polyline points="250,470 250,825" fill="none" stroke="#2563eb" stroke-width="2"/>
+<polygon points="250,825 245.0,813.0 255.0,813.0" fill="#2563eb"/>
+<polyline points="440,915 640,915" fill="none" stroke="#2563eb" stroke-width="2"/>
+<polygon points="640,915 628.0,920.0 628.0,910.0" fill="#2563eb"/>
+<polyline points="1030,875 1610,875 1610,360 1760,360" fill="none" stroke="#2563eb" stroke-width="2"/>
+<polygon points="1760,360 1748.0,365.0 1748.0,355.0" fill="#2563eb"/>
+<polyline points="1030,970 1760,970" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1760,970 1748.0,975.0 1748.0,965.0" fill="#087f75"/>
+<polyline points="500,1295 780,1295" fill="none" stroke="#7950c9" stroke-width="2"/>
+<polygon points="780,1295 768.0,1300.0 768.0,1290.0" fill="#7950c9"/>
+<polyline points="1170,1220 1170,1100 1995,1100 1995,1035" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1995,1035 2000.0,1047.0 1990.0,1047.0" fill="#087f75"/>
+<polygon points="1170,1220 1165.0,1208.0 1175.0,1208.0" fill="#087f75"/>
+<polyline points="1330,1295 1760,1295" fill="none" stroke="#7950c9" stroke-width="2"/>
+<polygon points="1760,1295 1748.0,1300.0 1748.0,1290.0" fill="#7950c9"/>
+<rect x="60" y="285" width="380" height="185" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="60" y="295" width="7" height="165" fill="#2563eb"/>
+<text x="82" y="313" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">EXPO MOBILE / WEB</text>
+<text x="82" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Scan client</text>
+<text x="82" y="377" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Upload resized food image</text>
+<text x="82" y="403" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Receive 202 + job ID</text>
+<text x="82" y="429" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Poll status / cancel through REST</text>
+<rect x="640" y="285" width="390" height="150" rx="12" fill="#ffffff" stroke="#14283f" stroke-width="1.5"/>
+<rect x="640" y="295" width="7" height="130" fill="#14283f"/>
+<text x="662" y="313" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#14283f">EXPRESS API</text>
+<text x="662" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Scan HTTP routes</text>
+<text x="662" y="377" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Multer memory upload • max 8 MB</text>
+<text x="662" y="403" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">POST / GET / DELETE scan-jobs</text>
+<rect x="1110" y="285" width="390" height="210" rx="12" fill="#ffffff" stroke="#b66017" stroke-width="1.5"/>
+<rect x="1110" y="295" width="7" height="190" fill="#b66017"/>
+<text x="1132" y="313" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#b66017">VOLATILE STATE</text>
+<text x="1132" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">In-memory job queue</text>
+<text x="1132" y="377" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Process-local Map; no shared broker</text>
+<text x="1132" y="403" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">2 concurrent jobs / 10 active cap</text>
+<text x="1132" y="429" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">60 s deadline / 180 s result TTL</text>
+<text x="1132" y="455" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Status disappears on restart / expiry</text>
+<rect x="1110" y="590" width="390" height="180" rx="12" fill="#ffffff" stroke="#7950c9" stroke-width="1.5"/>
+<rect x="1110" y="600" width="7" height="160" fill="#7950c9"/>
+<text x="1132" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7950c9">ASYNC CODE IN API PROCESS</text>
+<text x="1132" y="651" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Recognition + enrichment</text>
+<text x="1132" y="682" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Direct Gemini SDK calls</text>
+<text x="1132" y="708" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Categories / nutrition / storage rules</text>
+<text x="1132" y="734" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Model fallback within time budget</text>
+<rect x="640" y="590" width="390" height="180" rx="12" fill="#ffffff" stroke="#087f75" stroke-width="1.5"/>
+<rect x="640" y="600" width="7" height="160" fill="#087f75"/>
+<text x="662" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#087f75">SCAN RESULT</text>
+<text x="662" y="651" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Persistent scan audit</text>
+<text x="662" y="682" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Write scan_results in MongoDB</text>
+<text x="662" y="708" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Return structured review data</text>
+<text x="662" y="734" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Scanning alone does not add stock</text>
+<rect x="60" y="825" width="380" height="180" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="60" y="835" width="7" height="160" fill="#2563eb"/>
+<text x="82" y="853" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">CLIENT CONFIRMATION</text>
+<text x="82" y="886" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Review + save items</text>
+<text x="82" y="917" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">User corrects results and quantities</text>
+<text x="82" y="943" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Submit reviewed batch / image</text>
+<text x="82" y="969" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Stable keys allow safe retries</text>
+<rect x="640" y="825" width="390" height="180" rx="12" fill="#ffffff" stroke="#087f75" stroke-width="1.5"/>
+<rect x="640" y="835" width="7" height="160" fill="#087f75"/>
+<text x="662" y="853" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#087f75">EXPLICIT INVENTORY WRITE</text>
+<text x="662" y="886" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Batch save service</text>
+<text x="662" y="917" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Validate image digest / crop region</text>
+<text x="662" y="943" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Upload original image and crop URL</text>
+<text x="662" y="969" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Create selected food_items</text>
+<rect x="1760" y="285" width="470" height="150" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="1760" y="295" width="7" height="130" fill="#2563eb"/>
+<text x="1782" y="313" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">MEDIA</text>
+<text x="1782" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Cloudinary</text>
+<text x="1782" y="377" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Original images and crop delivery</text>
+<text x="1782" y="403" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Backend uploads; client reads URLs</text>
+<rect x="1760" y="590" width="470" height="150" rx="12" fill="#ffffff" stroke="#7950c9" stroke-width="1.5"/>
+<rect x="1760" y="600" width="7" height="130" fill="#7950c9"/>
+<text x="1782" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7950c9">EXTERNAL AI</text>
+<text x="1782" y="651" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Google Gemini</text>
+<text x="1782" y="682" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Food recognition / receipt OCR</text>
+<text x="1782" y="708" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Recipes and YouTube extraction</text>
+<rect x="1760" y="885" width="470" height="150" rx="12" fill="#ffffff" stroke="#087f75" stroke-width="1.5"/>
+<rect x="1760" y="895" width="7" height="130" fill="#087f75"/>
+<text x="1782" y="913" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#087f75">DURABLE DATA</text>
+<text x="1782" y="946" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">MongoDB</text>
+<text x="1782" y="977" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">scan_results / food_items / metadata</text>
+<text x="1782" y="1003" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Persistent application records</text>
+<rect x="70" y="1220" width="430" height="155" rx="12" fill="#ffffff" stroke="#7950c9" stroke-width="1.5"/>
+<rect x="70" y="1230" width="7" height="135" fill="#7950c9"/>
+<text x="92" y="1248" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7950c9">PROCESS-LOCAL SCHEDULER</text>
+<text x="92" y="1281" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Notification timer</text>
+<text x="92" y="1312" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">First check after 10 s</text>
+<text x="92" y="1338" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Then setInterval every 6 hours</text>
+<rect x="780" y="1220" width="550" height="155" rx="12" fill="#ffffff" stroke="#14283f" stroke-width="1.5"/>
+<rect x="780" y="1230" width="7" height="135" fill="#14283f"/>
+<text x="802" y="1248" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#14283f">NODE.JS SERVICE</text>
+<text x="802" y="1281" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Notification service</text>
+<text x="802" y="1312" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Read foods / rules and write notifications</text>
+<text x="802" y="1338" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Send when a new alert and token exist</text>
+<rect x="1760" y="1220" width="470" height="155" rx="12" fill="#ffffff" stroke="#7950c9" stroke-width="1.5"/>
+<rect x="1760" y="1230" width="7" height="135" fill="#7950c9"/>
+<text x="1782" y="1248" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7950c9">EXTERNAL DELIVERY</text>
+<text x="1782" y="1281" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Expo Push Service</text>
+<text x="1782" y="1312" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">HTTP push API → native device</text>
+<text x="1782" y="1338" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">In-app inbox is read separately via REST</text>
+<text x="60" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#087f75">FRESHFRIENDS  /  SYSTEM ARCHITECTURE</text>
+<text x="60" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#14283f">Backend Execution &amp; Data Flow</text>
+<text x="60" y="143" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">Scan work and notification scheduling execute inside Node.js; they are not separate Python, Redis or worker services.</text>
+<text x="60" y="1554" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#53657a">Source audit: 12 Nov 2026  |  Render and Brevo confirmed by project owner  |  No live service or deployment inspection</text>
+<text x="70" y="1427" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">Current scaling constraint: scan job status lives in one process. Multiple API instances require shared job state or appropriate request routing.</text>
+<rect x="460" y="320" width="160" height="30" rx="5" fill="white"/>
+<text x="540.0" y="340" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">Upload / poll</text>
+<rect x="1330" y="530" width="180" height="30" rx="5" fill="white"/>
+<text x="1420.0" y="550" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#b66017">Async execution</text>
+<rect x="1550" y="635" width="160" height="30" rx="5" fill="white"/>
+<text x="1630.0" y="655" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#7950c9">HTTPS SDK</text>
+<rect x="1425" y="757" width="170" height="30" rx="5" fill="white"/>
+<text x="1510.0" y="777" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">Persist audit</text>
+<rect x="270" y="620" width="180" height="30" rx="5" fill="white"/>
+<text x="360.0" y="640" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">Review result</text>
+<rect x="470" y="875" width="140" height="30" rx="5" fill="white"/>
+<text x="540.0" y="895" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">Save items</text>
+<rect x="1640" y="460" width="150" height="30" rx="5" fill="white"/>
+<text x="1715.0" y="480" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">Upload image</text>
+<rect x="1240" y="986" width="300" height="30" rx="5" fill="white"/>
+<text x="1390.0" y="1006" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">URLs + inventory records</text>
+<rect x="555" y="1255" width="190" height="30" rx="5" fill="white"/>
+<text x="650.0" y="1275" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#7950c9">Scheduled check</text>
+<rect x="1480" y="1060" width="180" height="30" rx="5" fill="white"/>
+<text x="1570.0" y="1080" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">Read / write</text>
+<rect x="1370" y="1255" width="340" height="30" rx="5" fill="white"/>
+<text x="1540.0" y="1275" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#7950c9">Send registered token + message</text>
+</svg>

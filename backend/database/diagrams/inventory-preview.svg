@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1740" height="1200" viewBox="0 0 1740 1200">
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="50" y="57" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#0f172a">01 Kho thực phẩm</text>
+<text x="50" y="88" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#334155">Trường tham chiếu → _id của collection đích · Mỗi màu tương ứng một collection đích</text>
+<text x="50" y="116" font-family="Arial, sans-serif" font-size="14" font-weight="normal" fill="#334155">! bắt buộc   ? tùy chọn   [] mảng nhúng   | một   O tùy chọn   chân quạ: nhiều</text>
+<polyline points="660,382.5 632,382.5 632,227.4 480,227.4" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M660,375.5 L646,382.5" stroke="#2563eb" fill="none"/>
+<path d="M660,389.5 L646,382.5" stroke="#2563eb" fill="none"/>
+<circle cx="639" cy="382.5" r="4" fill="#f8fafc" stroke="#2563eb"/>
+<path d="M487,220.4 V234.4" stroke="#2563eb" fill="none"/>
+<circle cx="501" cy="227.4" r="4" fill="#f8fafc" stroke="#2563eb"/>
+<polyline points="660,409.5 625,409.5 625,530.1 480,530.1" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M660,402.5 L646,409.5" stroke="#7c3aed" fill="none"/>
+<path d="M660,416.5 L646,409.5" stroke="#7c3aed" fill="none"/>
+<circle cx="639" cy="409.5" r="4" fill="#f8fafc" stroke="#7c3aed"/>
+<path d="M487,523.1 V537.1" stroke="#7c3aed" fill="none"/>
+<circle cx="501" cy="530.1" r="4" fill="#f8fafc" stroke="#7c3aed"/>
+<polyline points="1080,436.5 1122,436.5 1122,238.2 1260,238.2" fill="none" stroke="#c2410c" stroke-width="1.6"/>
+<path d="M1080,429.5 L1094,436.5" stroke="#c2410c" fill="none"/>
+<path d="M1080,443.5 L1094,436.5" stroke="#c2410c" fill="none"/>
+<circle cx="1101" cy="436.5" r="4" fill="#f8fafc" stroke="#c2410c"/>
+<path d="M1253,231.2 V245.2" stroke="#c2410c" fill="none"/>
+<polyline points="1080,463.5 1129,463.5 1129,520.9 1260,520.9" fill="none" stroke="#be185d" stroke-width="1.6"/>
+<path d="M1080,456.5 L1094,463.5" stroke="#be185d" fill="none"/>
+<path d="M1080,470.5 L1094,463.5" stroke="#be185d" fill="none"/>
+<circle cx="1101" cy="463.5" r="4" fill="#f8fafc" stroke="#be185d"/>
+<path d="M1253,513.9 V527.9" stroke="#be185d" fill="none"/>
+<polyline points="660,490.5 604,490.5 604,852.8 480,852.8" fill="none" stroke="#0891b2" stroke-width="1.6"/>
+<path d="M660,483.5 L646,490.5" stroke="#0891b2" fill="none"/>
+<path d="M660,497.5 L646,490.5" stroke="#0891b2" fill="none"/>
+<circle cx="639" cy="490.5" r="4" fill="#f8fafc" stroke="#0891b2"/>
+<path d="M487,845.8 V859.8" stroke="#0891b2" fill="none"/>
+<circle cx="501" cy="852.8" r="4" fill="#f8fafc" stroke="#0891b2"/>
+<polyline points="660,517.5 597,517.5 597,852.8 480,852.8" fill="none" stroke="#0891b2" stroke-width="1.6"/>
+<path d="M660,510.5 L646,517.5" stroke="#0891b2" fill="none"/>
+<path d="M660,524.5 L646,517.5" stroke="#0891b2" fill="none"/>
+<circle cx="639" cy="517.5" r="4" fill="#f8fafc" stroke="#0891b2"/>
+<path d="M487,845.8 V859.8" stroke="#0891b2" fill="none"/>
+<circle cx="501" cy="852.8" r="4" fill="#f8fafc" stroke="#0891b2"/>
+<polyline points="1080,544.5 1150,544.5 1150,863.6 1260,863.6" fill="none" stroke="#475569" stroke-width="1.6"/>
+<path d="M1080,537.5 L1094,544.5" stroke="#475569" fill="none"/>
+<path d="M1080,551.5 L1094,544.5" stroke="#475569" fill="none"/>
+<circle cx="1101" cy="544.5" r="4" fill="#f8fafc" stroke="#475569"/>
+<path d="M1253,856.6 V870.6" stroke="#475569" fill="none"/>
+<circle cx="1239" cy="863.6" r="4" fill="#f8fafc" stroke="#475569"/>
+<polyline points="660,571.5 583,571.5 583,227.4 480,227.4" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M660,564.5 L646,571.5" stroke="#2563eb" fill="none"/>
+<path d="M660,578.5 L646,571.5" stroke="#2563eb" fill="none"/>
+<circle cx="639" cy="571.5" r="4" fill="#f8fafc" stroke="#2563eb"/>
+<path d="M487,220.4 V234.4" stroke="#2563eb" fill="none"/>
+<polyline points="660,598.5 576,598.5 576,227.4 480,227.4" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M660,591.5 L646,598.5" stroke="#2563eb" fill="none"/>
+<path d="M660,605.5 L646,598.5" stroke="#2563eb" fill="none"/>
+<circle cx="639" cy="598.5" r="4" fill="#f8fafc" stroke="#2563eb"/>
+<path d="M487,220.4 V234.4" stroke="#2563eb" fill="none"/>
+<circle cx="501" cy="227.4" r="4" fill="#f8fafc" stroke="#2563eb"/>
+<polyline points="1260,542.5 1232,542.5 1232,227.4 480,227.4" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M1260,535.5 L1246,542.5" stroke="#2563eb" fill="none"/>
+<path d="M1260,549.5 L1246,542.5" stroke="#2563eb" fill="none"/>
+<circle cx="1239" cy="542.5" r="4" fill="#f8fafc" stroke="#2563eb"/>
+<path d="M487,220.4 V234.4" stroke="#2563eb" fill="none"/>
+<circle cx="501" cy="227.4" r="4" fill="#f8fafc" stroke="#2563eb"/>
+<polyline points="1260,569.5 1225,569.5 1225,678 515,678 515,530.1 480,530.1" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M1260,562.5 L1246,569.5" stroke="#7c3aed" fill="none"/>
+<path d="M1260,576.5 L1246,569.5" stroke="#7c3aed" fill="none"/>
+<circle cx="1239" cy="569.5" r="4" fill="#f8fafc" stroke="#7c3aed"/>
+<path d="M487,523.1 V537.1" stroke="#7c3aed" fill="none"/>
+<circle cx="501" cy="530.1" r="4" fill="#f8fafc" stroke="#7c3aed"/>
+<rect x="60" y="180" width="420" height="133" rx="6" fill="white" stroke="#2563eb"/>
+<rect x="60" y="180" width="420" height="42" rx="4" fill="#2563eb"/>
+<text x="74" y="208" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">users</text>
+<text x="74" y="241" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">_id   PK</text>
+<text x="74" y="268" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">email</text>
+<text x="74" y="295" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">(collection tham chiếu)</text>
+<rect x="60" y="480" width="420" height="106" rx="6" fill="white" stroke="#7c3aed"/>
+<rect x="60" y="480" width="420" height="42" rx="4" fill="#7c3aed"/>
+<text x="74" y="508" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">households</text>
+<text x="74" y="541" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">_id   PK</text>
+<text x="74" y="568" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">(collection tham chiếu)</text>
+<rect x="60" y="800" width="420" height="106" rx="6" fill="white" stroke="#0891b2"/>
+<rect x="60" y="800" width="420" height="42" rx="4" fill="#0891b2"/>
+<text x="74" y="828" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">scan_results</text>
+<text x="74" y="861" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">_id   PK</text>
+<text x="74" y="888" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">(collection tham chiếu)</text>
+<rect x="660" y="300" width="420" height="349" rx="6" fill="white" stroke="#15803d"/>
+<rect x="660" y="300" width="420" height="42" rx="4" fill="#15803d"/>
+<text x="674" y="328" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">food_items</text>
+<text x="674" y="361" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">_id   PK</text>
+<text x="674" y="388" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">userId  ?</text>
+<text x="674" y="415" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">householdId  ?</text>
+<text x="674" y="442" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">categoryId  !</text>
+<text x="674" y="469" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">storageLocationId  !</text>
+<text x="674" y="496" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">imageSourceScanId  ?</text>
+<text x="674" y="523" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">scanResultId  ?</text>
+<text x="674" y="550" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">aiPredictionId  ?</text>
+<text x="674" y="577" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">createdBy  !</text>
+<text x="674" y="604" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">updatedBy  ?</text>
+<text x="674" y="631" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">ownerType</text>
+<rect x="1260" y="180" width="420" height="106" rx="6" fill="white" stroke="#c2410c"/>
+<rect x="1260" y="180" width="420" height="42" rx="4" fill="#c2410c"/>
+<text x="1274" y="208" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">food_categories</text>
+<text x="1274" y="241" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">_id   PK</text>
+<text x="1274" y="268" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">(collection tham chiếu)</text>
+<rect x="1260" y="460" width="420" height="187" rx="6" fill="white" stroke="#be185d"/>
+<rect x="1260" y="460" width="420" height="42" rx="4" fill="#be185d"/>
+<text x="1274" y="488" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">storage_locations</text>
+<text x="1274" y="521" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">_id   PK</text>
+<text x="1274" y="548" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">userId  ?</text>
+<text x="1274" y="575" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">householdId  ?</text>
+<text x="1274" y="602" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">ownerType</text>
+<text x="1274" y="629" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">storageType</text>
+<rect x="1260" y="800" width="420" height="106" rx="6" fill="white" stroke="#475569"/>
+<rect x="1260" y="800" width="420" height="42" rx="4" fill="#475569"/>
+<text x="1274" y="828" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">ai_predictions</text>
+<text x="1274" y="861" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">_id   PK</text>
+<text x="1274" y="888" font-family="Consolas, monospace" font-size="14" font-weight="normal" fill="#1e293b">(collection tham chiếu)</text>
+<text x="50" y="989" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#334155">• ownerType = USER: sở hữu qua userId; HOUSEHOLD: sở hữu qua householdId. createdBy là người thao tác.</text>
+<text x="50" y="1021" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#334155">• scanResultId và imageSourceScanId là hai vai trò riêng; một scan có thể liên kết nhiều food_items.</text>
+<text x="50" y="1053" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#334155">• aiPredictionId có ref trong model; chưa thấy luồng hiện tại gán giá trị cho trường này.</text>
+</svg>
