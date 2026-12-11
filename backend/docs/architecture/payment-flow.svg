@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1580" viewBox="0 0 2300 1580">
+<rect width="100%" height="100%" fill="#f4f7fc"/>
+<rect x="40" y="200" width="2220" height="650" rx="14" fill="#e9f7f3" stroke="#b4ded4"/>
+<text x="64" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#53657a">WEB FAMILY  /  PAYOS</text>
+<rect x="40" y="890" width="2220" height="590" rx="14" fill="#fff0f3" stroke="#ecc5ce"/>
+<text x="64" y="926" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#53657a">NATIVE INDIVIDUAL PREMIUM  /  REVENUECAT</text>
+<polyline points="480,360 810,360" fill="none" stroke="#2563eb" stroke-width="2"/>
+<polygon points="810,360 798.0,365.0 798.0,355.0" fill="#2563eb"/>
+<polyline points="1360,360 1740,360" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1740,360 1728.0,365.0 1728.0,355.0" fill="#087f75"/>
+<polyline points="260,305 260,260 1960,260 1960,305" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1960,305 1955.0,293.0 1965.0,293.0" fill="#087f75"/>
+<polyline points="1360,435 1740,435" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1740,435 1728.0,440.0 1728.0,430.0" fill="#087f75"/>
+<polygon points="1360,435 1372.0,430.0 1372.0,440.0" fill="#087f75"/>
+<polyline points="1960,515 1960,612 1450,612 1450,510 1360,510" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1360,510 1372.0,505.0 1372.0,515.0" fill="#087f75"/>
+<polyline points="480,480 810,480" fill="none" stroke="#2563eb" stroke-width="2"/>
+<polygon points="810,480 798.0,485.0 798.0,475.0" fill="#2563eb"/>
+<polygon points="480,480 492.0,475.0 492.0,485.0" fill="#2563eb"/>
+<polyline points="1085,555 1085,705" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1085,705 1080.0,693.0 1090.0,693.0" fill="#087f75"/>
+<polyline points="480,1070 810,1070" fill="none" stroke="#c33d54" stroke-width="2"/>
+<polygon points="810,1070 798.0,1075.0 798.0,1065.0" fill="#c33d54"/>
+<polygon points="480,1070 492.0,1065.0 492.0,1075.0" fill="#c33d54"/>
+<polyline points="1360,1070 1740,1070" fill="none" stroke="#c33d54" stroke-width="2"/>
+<polygon points="1740,1070 1728.0,1075.0 1728.0,1065.0" fill="#c33d54"/>
+<polyline points="1085,1165 1085,1280" fill="none" stroke="#c33d54" stroke-width="2"/>
+<polygon points="1085,1280 1080.0,1268.0 1090.0,1268.0" fill="#c33d54"/>
+<polygon points="1085,1165 1090.0,1177.0 1080.0,1177.0" fill="#c33d54"/>
+<polyline points="1965,1165 1965,1280" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1965,1280 1960.0,1268.0 1970.0,1268.0" fill="#087f75"/>
+<rect x="70" y="305" width="410" height="210" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="70" y="315" width="7" height="190" fill="#2563eb"/>
+<text x="92" y="333" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">WEB CLIENT</text>
+<text x="92" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Web Family plan UI</text>
+<text x="92" y="397" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Household owner selects a plan</text>
+<text x="92" y="423" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Receives checkout URL from API</text>
+<text x="92" y="449" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Opens payOS in browser / popup</text>
+<text x="92" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Polls the server for verified status</text>
+<rect x="810" y="305" width="550" height="250" rx="12" fill="#ffffff" stroke="#14283f" stroke-width="1.5"/>
+<rect x="810" y="315" width="7" height="230" fill="#14283f"/>
+<text x="832" y="333" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#14283f">EXPRESS + @PAYOS/NODE</text>
+<text x="832" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Payment service on Render</text>
+<text x="832" y="397" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Validate owner, plan and server price</text>
+<text x="832" y="423" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Create PENDING payment record</text>
+<text x="832" y="449" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Verify signature + re-read payOS</text>
+<text x="832" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Idempotent payment application</text>
+<text x="832" y="501" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Return the stored payment status</text>
+<rect x="1740" y="305" width="450" height="210" rx="12" fill="#ffffff" stroke="#087f75" stroke-width="1.5"/>
+<rect x="1740" y="315" width="7" height="190" fill="#087f75"/>
+<text x="1762" y="333" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#087f75">EXTERNAL PROVIDER</text>
+<text x="1762" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">payOS</text>
+<text x="1762" y="397" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Hosted VND checkout</text>
+<text x="1762" y="423" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Payment link API / status API</text>
+<text x="1762" y="449" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Signed payment webhook</text>
+<text x="1762" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Return / cancel navigation</text>
+<rect x="810" y="705" width="550" height="110" rx="12" fill="#ffffff" stroke="#087f75" stroke-width="1.5"/>
+<rect x="810" y="715" width="7" height="90" fill="#087f75"/>
+<text x="832" y="733" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#087f75">PERSISTENT ENTITLEMENT</text>
+<text x="832" y="766" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">MongoDB transaction</text>
+<text x="832" y="797" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">payment_transactions + subscriptions</text>
+<rect x="70" y="980" width="410" height="185" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="70" y="990" width="7" height="165" fill="#2563eb"/>
+<text x="92" y="1008" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">ANDROID / IOS</text>
+<text x="92" y="1041" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Native mobile app</text>
+<text x="92" y="1072" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">RevenueCat SDK initialized for user</text>
+<text x="92" y="1098" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Purchase / restore Premium</text>
+<text x="92" y="1124" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Skipped on web and Expo Go</text>
+<rect x="810" y="980" width="550" height="185" rx="12" fill="#ffffff" stroke="#c33d54" stroke-width="1.5"/>
+<rect x="810" y="990" width="7" height="165" fill="#c33d54"/>
+<text x="832" y="1008" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#c33d54">INDIVIDUAL PREMIUM</text>
+<text x="832" y="1041" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">RevenueCat</text>
+<text x="832" y="1072" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Native purchase / restore integration</text>
+<text x="832" y="1098" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">App user identity and entitlements</text>
+<text x="832" y="1124" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Webhook events sent to backend</text>
+<rect x="1740" y="980" width="450" height="185" rx="12" fill="#ffffff" stroke="#14283f" stroke-width="1.5"/>
+<rect x="1740" y="990" width="7" height="165" fill="#14283f"/>
+<text x="1762" y="1008" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#14283f">REVENUECAT WEBHOOK</text>
+<text x="1762" y="1041" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Backend on Render</text>
+<text x="1762" y="1072" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Check webhook Authorization</text>
+<text x="1762" y="1098" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Process subscription lifecycle</text>
+<text x="1762" y="1124" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Record payment and entitlement</text>
+<rect x="810" y="1280" width="550" height="130" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="810" y="1290" width="7" height="110" fill="#64748b"/>
+<text x="832" y="1308" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#64748b">STORE BILLING</text>
+<text x="832" y="1341" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">App Store / Google Play</text>
+<text x="832" y="1372" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Native in-app subscription billing</text>
+<text x="832" y="1398" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Handled through the RevenueCat integration</text>
+<rect x="1740" y="1280" width="450" height="130" rx="12" fill="#ffffff" stroke="#087f75" stroke-width="1.5"/>
+<rect x="1740" y="1290" width="7" height="110" fill="#087f75"/>
+<text x="1762" y="1308" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#087f75">PERSISTENCE</text>
+<text x="1762" y="1341" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">MongoDB</text>
+<text x="1762" y="1372" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">subscriptions</text>
+<text x="1762" y="1398" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">payment_transactions</text>
+<text x="60" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#087f75">FRESHFRIENDS  /  SYSTEM ARCHITECTURE</text>
+<text x="60" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#14283f">Payments: payOS + RevenueCat</text>
+<text x="60" y="143" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">payOS serves Family checkout on web; RevenueCat remains the native Individual Premium billing path.</text>
+<text x="60" y="1534" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#53657a">Source audit: 12 Nov 2026  |  Render and Brevo confirmed by project owner  |  No live service or deployment inspection</text>
+<text x="70" y="673" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Return / cancel URLs navigate the browser.</text>
+<text x="70" y="700" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Access is granted only after server verification.</text>
+<text x="70" y="727" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Polling: every 5 s, up to 12 automatic attempts;</text>
+<text x="70" y="754" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">manual refresh and focus checks also exist.</text>
+<text x="70" y="1278" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">These are two supported billing paths.</text>
+<text x="70" y="1305" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">The repository has not removed RevenueCat.</text>
+<text x="70" y="1332" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">MoMo / VNPAY / Stripe enum values alone</text>
+<text x="70" y="1359" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">do not represent implemented integrations.</text>
+<rect x="530" y="308" width="240" height="52" rx="5" fill="white"/>
+<text x="650.0" y="328" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">1  POST /api/payments/</text>
+<text x="650.0" y="350" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">    payos/checkout</text>
+<rect x="1415" y="324" width="265" height="30" rx="5" fill="white"/>
+<text x="1547.5" y="344" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">2  Create payment link</text>
+<rect x="860" y="219" width="420" height="30" rx="5" fill="white"/>
+<text x="1070.0" y="239" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">3  Browser opens returned checkout URL</text>
+<rect x="1400" y="399" width="300" height="30" rx="5" fill="white"/>
+<text x="1550.0" y="419" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">5  Retrieve / verify paid status</text>
+<rect x="1555" y="558" width="350" height="52" rx="5" fill="white"/>
+<text x="1730.0" y="578" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">4  Signed POST</text>
+<text x="1730.0" y="600" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">    /api/payments/payos/webhook</text>
+<rect x="530" y="487" width="250" height="52" rx="5" fill="white"/>
+<text x="655.0" y="507" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">7  GET /api/payments/</text>
+<text x="655.0" y="529" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">    :orderCode/status</text>
+<rect x="1120" y="600" width="240" height="52" rx="5" fill="white"/>
+<text x="1240.0" y="620" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">6  Atomic payment +</text>
+<text x="1240.0" y="642" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">    Family entitlement</text>
+<rect x="545" y="1030" width="220" height="30" rx="5" fill="white"/>
+<text x="655.0" y="1050" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#c33d54">Purchase / restore</text>
+<rect x="1415" y="1013" width="275" height="52" rx="5" fill="white"/>
+<text x="1552.5" y="1033" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#c33d54">POST /api/payments/</text>
+<text x="1552.5" y="1055" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#c33d54">revenuecat/webhook</text>
+<rect x="1110" y="1205" width="180" height="30" rx="5" fill="white"/>
+<text x="1200.0" y="1225" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#c33d54">Store billing</text>
+<rect x="1990" y="1205" width="110" height="30" rx="5" fill="white"/>
+<text x="2045.0" y="1225" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">Persist</text>
+</svg>

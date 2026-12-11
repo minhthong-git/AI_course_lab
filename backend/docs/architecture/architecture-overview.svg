@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1500" viewBox="0 0 2300 1500">
+<rect width="100%" height="100%" fill="#f4f7fc"/>
+<rect x="40" y="188" width="500" height="965" rx="14" fill="#edf2f8" stroke="#dce5ef"/>
+<text x="64" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#53657a">CLIENTS + CLIENT INTEGRATIONS</text>
+<rect x="690" y="188" width="680" height="965" rx="14" fill="#eaf1ff" stroke="#bfd0f3"/>
+<text x="714" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#53657a">RENDER  /  NODE.JS WEB SERVICE</text>
+<rect x="1520" y="188" width="740" height="965" rx="14" fill="#edf2f8" stroke="#dce5ef"/>
+<text x="1544" y="224" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#53657a">MANAGED DATA + EXTERNAL APIs</text>
+<polyline points="510,335 620,335 620,445 730,445" fill="none" stroke="#2563eb" stroke-width="2"/>
+<polygon points="730,445 718.0,450.0 718.0,440.0" fill="#2563eb"/>
+<polygon points="510,335 522.0,330.0 522.0,340.0" fill="#2563eb"/>
+<polyline points="290,425 290,490" fill="none" stroke="#c33d54" stroke-width="2"/>
+<polygon points="290,490 285.0,478.0 295.0,478.0" fill="#c33d54"/>
+<polygon points="290,425 295.0,437.0 285.0,437.0" fill="#c33d54"/>
+<polyline points="510,565 730,565" fill="none" stroke="#c33d54" stroke-width="2"/>
+<polygon points="730,565 718.0,570.0 718.0,560.0" fill="#c33d54"/>
+<polyline points="510,805 620,805 620,805 730,805" fill="none" stroke="#2563eb" stroke-width="2"/>
+<polygon points="730,805 718.0,810.0 718.0,800.0" fill="#2563eb"/>
+<polygon points="510,805 522.0,800.0 522.0,810.0" fill="#2563eb"/>
+<polyline points="280,890 280,970" fill="none" stroke="#b66017" stroke-width="2"/>
+<polygon points="280,970 275.0,958.0 285.0,958.0" fill="#b66017"/>
+<polygon points="280,890 285.0,902.0 275.0,902.0" fill="#b66017"/>
+<polyline points="730,930 640,930 640,1045 510,1045" fill="none" stroke="#b66017" stroke-width="2"/>
+<polygon points="510,1045 522.0,1040.0 522.0,1050.0" fill="#b66017"/>
+<polygon points="730,930 718.0,935.0 718.0,925.0" fill="#b66017"/>
+<polyline points="1330,445 1450,445 1450,310 1570,310" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1570,310 1558.0,315.0 1558.0,305.0" fill="#087f75"/>
+<polygon points="1330,445 1342.0,440.0 1342.0,450.0" fill="#087f75"/>
+<polyline points="1330,525 1410,525 1410,480 1570,480" fill="none" stroke="#2563eb" stroke-width="2"/>
+<polygon points="1570,480 1558.0,485.0 1558.0,475.0" fill="#2563eb"/>
+<polygon points="1330,525 1342.0,520.0 1342.0,530.0" fill="#2563eb"/>
+<polyline points="1330,650 1570,650" fill="none" stroke="#7950c9" stroke-width="2"/>
+<polygon points="1570,650 1558.0,655.0 1558.0,645.0" fill="#7950c9"/>
+<polygon points="1330,650 1342.0,645.0 1342.0,655.0" fill="#7950c9"/>
+<polyline points="1330,760 1430,760 1430,830 1570,830" fill="none" stroke="#087f75" stroke-width="2"/>
+<polygon points="1570,830 1558.0,835.0 1558.0,825.0" fill="#087f75"/>
+<polygon points="1330,760 1342.0,755.0 1342.0,765.0" fill="#087f75"/>
+<polyline points="1330,940 1490,940 1490,1030 1570,1030" fill="none" stroke="#b66017" stroke-width="2"/>
+<polygon points="1570,1030 1558.0,1035.0 1558.0,1025.0" fill="#b66017"/>
+<polygon points="1330,940 1342.0,935.0 1342.0,945.0" fill="#b66017"/>
+<polyline points="920,995 920,1115 1010,1115 1010,1220" fill="none" stroke="#b66017" stroke-width="2"/>
+<polygon points="1010,1220 1005.0,1208.0 1015.0,1208.0" fill="#b66017"/>
+<polyline points="1220,995 1220,1180 1880,1180 1880,1220" fill="none" stroke="#7950c9" stroke-width="2"/>
+<polygon points="1880,1220 1875.0,1208.0 1885.0,1208.0" fill="#7950c9"/>
+<rect x="70" y="250" width="440" height="175" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="70" y="260" width="7" height="155" fill="#2563eb"/>
+<text x="92" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">NATIVE CLIENT</text>
+<text x="92" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Mobile app</text>
+<text x="92" y="342" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Expo / React Native / TypeScript</text>
+<text x="92" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Android + iOS • Redux / AsyncStorage</text>
+<text x="92" y="394" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Camera, location and native push</text>
+<rect x="70" y="490" width="440" height="145" rx="12" fill="#ffffff" stroke="#c33d54" stroke-width="1.5"/>
+<rect x="70" y="500" width="7" height="125" fill="#c33d54"/>
+<text x="92" y="518" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#c33d54">EXTERNAL BILLING</text>
+<text x="92" y="551" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">RevenueCat</text>
+<text x="92" y="582" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Individual Premium • native SDK</text>
+<text x="92" y="608" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Purchase / restore • store billing</text>
+<rect x="70" y="720" width="440" height="170" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="70" y="730" width="7" height="150" fill="#2563eb"/>
+<text x="92" y="748" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">BROWSER CLIENT</text>
+<text x="92" y="781" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Web app</text>
+<text x="92" y="812" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Expo Web / React Native Web</text>
+<text x="92" y="838" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Landing, admin and household UI</text>
+<text x="92" y="864" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Family plan checkout with payOS</text>
+<rect x="70" y="970" width="440" height="145" rx="12" fill="#ffffff" stroke="#b66017" stroke-width="1.5"/>
+<rect x="70" y="980" width="7" height="125" fill="#b66017"/>
+<text x="92" y="998" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#b66017">EXTERNAL IDENTITY</text>
+<text x="92" y="1031" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Google OAuth</text>
+<text x="92" y="1062" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Client sign-in via Expo AuthSession</text>
+<text x="92" y="1088" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Backend requests Google userinfo</text>
+<rect x="730" y="370" width="600" height="625" rx="12" fill="#ffffff" stroke="#14283f" stroke-width="1.5"/>
+<rect x="730" y="380" width="7" height="605" fill="#14283f"/>
+<text x="752" y="398" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#14283f">ONE BACKEND APPLICATION</text>
+<text x="752" y="431" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Express API + TypeScript</text>
+<text x="752" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">HTTP(S) /api • JSON + multipart uploads</text>
+<text x="752" y="488" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">JWT auth • roles • household permissions</text>
+<text x="752" y="514" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a"></text>
+<text x="752" y="540" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">DOMAIN SERVICES</text>
+<text x="752" y="566" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Inventory • household • shopping lists</text>
+<text x="752" y="592" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Recipes • meal plans • nutrition</text>
+<text x="752" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Subscriptions • payments • admin</text>
+<text x="752" y="644" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a"></text>
+<text x="752" y="670" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">RUNNING INSIDE THIS PROCESS</text>
+<text x="752" y="696" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Scan queue: RAM / 2 concurrent jobs</text>
+<text x="752" y="722" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Notification checks: timer / every 6 hours</text>
+<text x="752" y="748" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a"></text>
+<text x="752" y="774" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Mongoose + provider SDK / HTTP adapters</text>
+<rect x="1570" y="250" width="640" height="125" rx="12" fill="#ffffff" stroke="#087f75" stroke-width="1.5"/>
+<rect x="1570" y="260" width="7" height="105" fill="#087f75"/>
+<text x="1592" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#087f75">PERSISTENCE</text>
+<text x="1592" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">MongoDB / Atlas</text>
+<text x="1592" y="342" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Mongoose • application data + scan audit</text>
+<text x="1592" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Transactions for payments and memberships</text>
+<rect x="1570" y="420" width="640" height="125" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="1570" y="430" width="7" height="105" fill="#2563eb"/>
+<text x="1592" y="448" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">MEDIA STORAGE / DELIVERY</text>
+<text x="1592" y="481" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Cloudinary</text>
+<text x="1592" y="512" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Backend uploads images and creates crop URLs</text>
+<text x="1592" y="538" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Clients display media from returned URLs</text>
+<rect x="1570" y="590" width="640" height="125" rx="12" fill="#ffffff" stroke="#7950c9" stroke-width="1.5"/>
+<rect x="1570" y="600" width="7" height="105" fill="#7950c9"/>
+<text x="1592" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7950c9">AI PROVIDER</text>
+<text x="1592" y="651" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Google Gemini</text>
+<text x="1592" y="682" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Direct calls from TypeScript / Node.js</text>
+<text x="1592" y="708" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Food scans, receipt OCR, recipes and YouTube</text>
+<rect x="1570" y="760" width="640" height="145" rx="12" fill="#ffffff" stroke="#087f75" stroke-width="1.5"/>
+<rect x="1570" y="770" width="7" height="125" fill="#087f75"/>
+<text x="1592" y="788" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#087f75">FAMILY BILLING</text>
+<text x="1592" y="821" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">payOS</text>
+<text x="1592" y="852" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Family plans on web • VND payment links</text>
+<text x="1592" y="878" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Server checks signature, identity and paid amount</text>
+<rect x="1570" y="970" width="640" height="125" rx="12" fill="#ffffff" stroke="#b66017" stroke-width="1.5"/>
+<rect x="1570" y="980" width="7" height="105" fill="#b66017"/>
+<text x="1592" y="998" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#b66017">LOCATION SERVICES</text>
+<text x="1592" y="1031" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">OpenRouteService</text>
+<text x="1592" y="1062" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Nearby store POIs • driving matrix / directions</text>
+<text x="1592" y="1088" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Provider API called by backend</text>
+<rect x="730" y="1220" width="600" height="145" rx="12" fill="#ffffff" stroke="#b66017" stroke-width="1.5"/>
+<rect x="730" y="1230" width="7" height="125" fill="#b66017"/>
+<text x="752" y="1248" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#b66017">EMAIL DELIVERY</text>
+<text x="752" y="1281" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Brevo SMTP</text>
+<text x="752" y="1312" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Nodemailer sends account / reset OTP email</text>
+<text x="752" y="1338" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">SMTP / TLS configured by server environment</text>
+<rect x="1570" y="1220" width="640" height="145" rx="12" fill="#ffffff" stroke="#7950c9" stroke-width="1.5"/>
+<rect x="1570" y="1230" width="7" height="125" fill="#7950c9"/>
+<text x="1592" y="1248" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7950c9">PUSH DELIVERY</text>
+<text x="1592" y="1281" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#14283f">Expo Push Service</text>
+<text x="1592" y="1312" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Backend sends to registered Expo push tokens</text>
+<text x="1592" y="1338" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#53657a">Delivers to supported native builds / devices</text>
+<text x="60" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#087f75">FRESHFRIENDS  /  SYSTEM ARCHITECTURE</text>
+<text x="60" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#14283f">Application &amp; Infrastructure Overview</text>
+<text x="60" y="143" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">One Expo codebase • One Node.js API on Render • Managed data and external service integrations</text>
+<text x="60" y="1454" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#53657a">Source audit: 12 Nov 2026  |  Render and Brevo confirmed by project owner  |  No live service or deployment inspection</text>
+<text x="70" y="1225" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">Client → API: Bearer JWT</text>
+<text x="70" y="1251" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">Scan and household updates use HTTP polling.</text>
+<text x="70" y="1277" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">Native app registers its push token with API.</text>
+<text x="70" y="1303" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#53657a">Web hosting location was not specified.</text>
+<rect x="545" y="349" width="150" height="30" rx="5" fill="white"/>
+<text x="620.0" y="369" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">REST / JWT</text>
+<rect x="307" y="443" width="195" height="30" rx="5" fill="white"/>
+<text x="404.5" y="463" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#c33d54">SDK purchase / restore</text>
+<rect x="552" y="530" width="150" height="30" rx="5" fill="white"/>
+<text x="627.0" y="550" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#c33d54">Auth webhook</text>
+<rect x="550" y="770" width="150" height="30" rx="5" fill="white"/>
+<text x="625.0" y="790" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">REST / JWT</text>
+<rect x="300" y="918" width="100" height="30" rx="5" fill="white"/>
+<text x="350.0" y="938" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#b66017">OAuth</text>
+<rect x="550" y="978" width="100" height="30" rx="5" fill="white"/>
+<text x="600.0" y="998" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#b66017">userinfo</text>
+<rect x="1370" y="330" width="150" height="30" rx="5" fill="white"/>
+<text x="1445.0" y="350" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">Mongoose</text>
+<rect x="1370" y="545" width="165" height="30" rx="5" fill="white"/>
+<text x="1452.5" y="565" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#2563eb">Upload / URLs</text>
+<rect x="1380" y="615" width="150" height="30" rx="5" fill="white"/>
+<text x="1455.0" y="635" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#7950c9">HTTPS SDK</text>
+<rect x="1365" y="850" width="170" height="52" rx="5" fill="white"/>
+<text x="1450.0" y="870" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">Create / verify</text>
+<text x="1450.0" y="892" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#087f75">Signed webhook</text>
+<rect x="1360" y="1060" width="170" height="30" rx="5" fill="white"/>
+<text x="1445.0" y="1080" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#b66017">POIs / routes</text>
+<rect x="945" y="1140" width="130" height="30" rx="5" fill="white"/>
+<text x="1010.0" y="1160" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#b66017">Send OTP</text>
+<rect x="1415" y="1145" width="190" height="30" rx="5" fill="white"/>
+<text x="1510.0" y="1165" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#7950c9">Send notification</text>
+</svg>

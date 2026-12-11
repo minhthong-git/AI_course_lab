@@ -1,0 +1,9 @@
+node_modules
+.expo
+.expo-shared
+.expo-export-check
+dist
+build
+coverage
+.env
+.env.*
